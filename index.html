@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#100d0d">
+<meta name="description" content="HER ISSUE — special birthday digital magazine for Polina">
+<meta name="robots" content="noindex,nofollow">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="stylesheet" href="styles.css">
+<title>HER ISSUE — Special Birthday Edition</title>
+</head>
+<body>
+<div class="grain"></div>
+
+<section class="landing" id="landing">
+  <div class="landing-top"><span>SPECIAL BIRTHDAY EDITION</span><span>№001 — ДЕНЬ РОЖДЕНИЯ</span></div>
+  <div class="landing-cover">
+    <img src="pages/page-01.webp" alt="Обложка HER ISSUE">
+    <div class="landing-overlay">
+      <span class="overline">A VERY SPECIAL ISSUE</span>
+      <h1>HER<br><i>ISSUE</i></h1>
+      <p>ONE GIRL. A THOUSAND STORIES.<br>AN ENTIRE ISSUE ABOUT HER.</p>
+      <button class="open-btn" id="openBook">ОТКРЫТЬ ЖУРНАЛ <span>↗</span></button>
+    </div>
+  </div>
+  <div class="landing-bottom"><span>MADE WITH LOVE</span><span>FOR POLINA ♥</span></div>
+</section>
+
+<header class="appbar">
+  <button class="wordmark" id="goHome" aria-label="На главную">HER ISSUE<span>®</span></button>
+  <div class="bar-center">SPECIAL BIRTHDAY EDITION</div>
+  <button class="toc-trigger" id="tocOpen">СОДЕРЖАНИЕ <b>＋</b></button>
+</header>
+
+<main class="reader" id="reader">
+  <div class="reader-head">
+    <div class="edition">HER ISSUE <span>—</span> THE POLINA EDITION</div>
+    <div class="page-counter" id="counter">01 <i>/</i> 13</div>
+  </div>
+
+  <div class="book-area">
+    <div class="book-glow"></div>
+    <button class="edge-control edge-prev" id="prev" aria-label="Предыдущая страница"><span>‹</span></button>
+    <div class="book" id="book">
+      <div class="page-under" id="underPage">
+        <img id="underImage" src="pages/page-01.webp" alt="">
+      </div>
+      <div class="flip-sheet" id="flipSheet">
+        <div class="face front"><img id="frontImage" src="pages/page-01.webp" alt=""></div>
+        <div class="face back"><img id="backImage" src="pages/page-02.webp" alt=""></div>
+        <div class="page-shade"></div>
+        <div class="page-edge"></div>
+      </div>
+      <img class="static-page" id="staticPage" src="pages/page-01.webp" alt="Страница журнала HER ISSUE">
+      <button class="page-hit left-hit" id="leftHit" aria-label="Листать назад"></button>
+      <button class="page-hit right-hit" id="rightHit" aria-label="Листать вперёд"></button>
+      <div class="spine"></div>
+    </div>
+    <button class="edge-control edge-next" id="next" aria-label="Следующая страница"><span>›</span></button>
+  </div>
+
+  <div class="reader-controls">
+    <button class="control-btn" id="homePage"><span>↤</span><small>НАЧАЛО</small></button>
+    <div class="progress-area">
+      <div class="progress-track"><div class="progress-fill" id="progressFill"></div></div>
+      <div class="progress-label" id="progressLabel">СТРАНИЦА 1 ИЗ 13</div>
+    </div>
+    <button class="control-btn" id="fullScreen"><span>⛶</span><small>НА ВЕСЬ ЭКРАН</small></button>
+  </div>
+
+  <div class="one-hand">
+    <button id="onePrev" aria-label="Назад">←</button>
+    <span>ЛИСТАЙ ЖУРНАЛ</span>
+    <button id="oneNext" aria-label="Вперёд">→</button>
+  </div>
+  <div class="keyboard-hint">МОЖНО ЛИСТАТЬ МЫШЬЮ, СТРЕЛКАМИ КЛАВИАТУРЫ ИЛИ СВАЙПОМ</div>
+</main>
+
+<aside class="toc-panel" id="tocPanel" aria-hidden="true">
+  <div class="toc-header"><span>IN THIS ISSUE</span><button id="tocClose" aria-label="Закрыть">×</button></div>
+  <h2>СОДЕРЖАНИЕ</h2>
+  <div class="toc-sub">13 СТРАНИЦ · ОДНА ОСОБЕННАЯ ДЕВУШКА</div>
+  <nav id="tocLinks"></nav>
+  <div class="toc-footer">HER ISSUE · SPECIAL BIRTHDAY EDITION</div>
+</aside>
+<div class="scrim" id="scrim"></div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="app.js"></script>
+</body>
+</html>
